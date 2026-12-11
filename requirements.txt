@@ -1,0 +1,9 @@
+# Phase 1 (data pipeline, EDA, baselines)
+pandas>=2.1
+numpy>=1.26
+matplotlib>=3.8
+requests>=2.31
+scikit-learn>=1.4
+
+# Phase 2 only (GPU experiment; preinstalled on Kaggle)
+# torch>=2.2

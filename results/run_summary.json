@@ -1,0 +1,48 @@
+{
+  "split_sizes": {
+    "train": 34873,
+    "validation": 8760,
+    "test": 8041
+  },
+  "split_ranges_berlin": {
+    "train": [
+      "2021-01-08 23:00 +0100",
+      "2024-12-31 23:00 +0100"
+    ],
+    "validation": [
+      "2025-01-01 00:00 +0100",
+      "2025-12-31 23:00 +0100"
+    ],
+    "test": [
+      "2026-01-01 00:00 +0100",
+      "2026-12-10 23:00 +0100"
+    ]
+  },
+  "features": [
+    "fc_load_mw",
+    "fc_wind_onshore_mw",
+    "fc_wind_offshore_mw",
+    "fc_solar_mw",
+    "fc_wind_solar_mw",
+    "fc_residual_load_mw",
+    "fc_renewable_share",
+    "hour",
+    "dow",
+    "month",
+    "is_weekend",
+    "is_holiday",
+    "hour_sin",
+    "hour_cos",
+    "doy_sin",
+    "doy_cos",
+    "price_lag_24",
+    "price_lag_48",
+    "price_lag_168",
+    "price_roll_mean_24",
+    "price_roll_std_24",
+    "price_roll_mean_168",
+    "fc_residual_lag_24",
+    "fc_residual_lag_168"
+  ],
+  "best_model_by_validation_mae": "hist_gradient_boosting"
+}

@@ -1,0 +1,62 @@
+{
+  "rows": 52080,
+  "coverage_berlin": [
+    "2021-01-01 00:00 +0100",
+    "2026-12-10 23:00 +0100"
+  ],
+  "missing_per_column": {
+    "price_eur_mwh": 24,
+    "fc_load_mw": 0,
+    "fc_wind_onshore_mw": 0,
+    "fc_wind_offshore_mw": 0,
+    "fc_solar_mw": 0,
+    "fc_wind_solar_mw": 0,
+    "act_load_mw": 0,
+    "act_residual_load_mw": 0,
+    "act_wind_onshore_mw": 0,
+    "act_wind_offshore_mw": 0,
+    "act_solar_mw": 0,
+    "fc_residual_load_mw": 0,
+    "fc_renewable_share": 0
+  },
+  "price_eur_mwh": {
+    "mean": 120.78316582142305,
+    "median": 99.07,
+    "std": 98.8012328971719,
+    "min": -500.0,
+    "max": 936.87,
+    "p01": -9.98,
+    "p99": 506.78899999999936,
+    "negative_hours": 2001,
+    "negative_share": 0.03842165898617512,
+    "zero_hours": 223
+  },
+  "negative_share_by_year": {
+    "2021": 0.015867579908675798,
+    "2022": 0.007876712328767124,
+    "2023": 0.03436073059360731,
+    "2024": 0.052026411657559196,
+    "2025": 0.06541095890410958,
+    "2026": 0.0559593023255814
+  },
+  "mean_price_by_year": {
+    "2021": 96.84991780821917,
+    "2022": 235.4461426940639,
+    "2023": 95.17545205479452,
+    "2024": 78.51203324225865,
+    "2025": 89.32191210045663,
+    "2026": 130.06904518950435
+  },
+  "corr_with_price": {
+    "fc_load_mw": 0.21699081451353283,
+    "fc_wind_solar_mw": -0.4513482563020678,
+    "fc_residual_load_mw": 0.579079710534285,
+    "fc_renewable_share": -0.5187754839271483,
+    "act_load_mw": 0.20590636060778783,
+    "act_residual_load_mw": 0.5505951047999136
+  },
+  "forecast_vs_actual_mae_mw": {
+    "load": 2079.5065476190475,
+    "wind_solar": 1569.2463746159754
+  }
+}

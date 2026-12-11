@@ -1,0 +1,76 @@
+{
+  "_meta": {
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "torch_version": "2.11.0+cu130",
+    "seed": 0,
+    "rows": 52080,
+    "last_complete_day": "2026-12-10",
+    "split_sizes": {
+      "train": 34873,
+      "validation": 8760,
+      "test": 8041
+    },
+    "mlp_training": {
+      "best_val_huber": 0.018192218965319192,
+      "best_epoch": 19,
+      "epochs_run": 28,
+      "train_seconds": 13.4
+    },
+    "tcn_training": {
+      "best_val_huber": 0.017585600699514967,
+      "best_epoch": 13,
+      "epochs_run": 22,
+      "train_seconds": 151.0
+    },
+    "runtime_seconds": 199.8
+  },
+  "mlp": {
+    "validation": {
+      "n": 8760,
+      "mae": 13.46306037902832,
+      "rmse": 21.339323043823242,
+      "median_ae": 9.622150421142578,
+      "bias": 1.0936486721038818,
+      "neg_price_prevalence": 0.06541095890410958,
+      "neg_precision": 0.8597285067873304,
+      "neg_recall": 0.6631762652705061,
+      "neg_f1": 0.7487684729064039
+    },
+    "test": {
+      "n": 8041,
+      "mae": 24.105133056640625,
+      "rmse": 39.495819091796875,
+      "median_ae": 15.188985824584961,
+      "bias": -14.011702537536621,
+      "neg_price_prevalence": 0.057455540355677154,
+      "neg_precision": 0.6118012422360248,
+      "neg_recall": 0.8528138528138528,
+      "neg_f1": 0.7124773960216999
+    }
+  },
+  "tcn": {
+    "validation": {
+      "n": 8760,
+      "mae": 13.298628807067871,
+      "rmse": 20.852739334106445,
+      "median_ae": 9.370105743408203,
+      "bias": -1.288779616355896,
+      "neg_price_prevalence": 0.06541095890410958,
+      "neg_precision": 0.8354978354978355,
+      "neg_recall": 0.6736474694589878,
+      "neg_f1": 0.7458937198067633
+    },
+    "test": {
+      "n": 8041,
+      "mae": 24.641931533813477,
+      "rmse": 39.3248291015625,
+      "median_ae": 16.689682006835938,
+      "bias": -9.451711654663086,
+      "neg_price_prevalence": 0.057455540355677154,
+      "neg_precision": 0.5924170616113744,
+      "neg_recall": 0.8116883116883117,
+      "neg_f1": 0.684931506849315
+    }
+  }
+}
